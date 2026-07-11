@@ -83,20 +83,6 @@ Each script prints what it's doing and saves results — read the terminal outpu
 
 ---
 
-## For your Study Plan / application
-
-Once this runs successfully, you'll be able to say:
-
-> "I extended my published tamper-detection system by training a lightweight neural network
-> to classify anomalous consumption patterns, achieving [X]% precision and [Y]% recall on
-> held-out data, then compressed the model via TensorFlow Lite for deployment on
-> resource-constrained microcontroller hardware — directly addressing the limitations of the
-> threshold-based detection in my original EMIC 2026 paper."
-
-Fill in the actual X/Y numbers once you run `3_train_model.py` on the real data.
-
----
-
 ## Notes
 
 - If TensorFlow installation gives you trouble, `pip install tensorflow-cpu` is lighter and
