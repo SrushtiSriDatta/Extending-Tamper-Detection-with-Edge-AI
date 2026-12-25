@@ -1,6 +1,6 @@
 # Smart Energy Meter — AI-Powered Theft & Tamper Detection (v2)
 
-This project extends your original **Smart Energy Meter with Tamper Detection** (EMIC 2026 paper)
+This project extends my original **Smart Energy Meter with Tamper Detection** (ECMI 2026 paper)
 by replacing simple threshold-based tamper detection with a lightweight machine learning model
 that can run on an edge device (microcontroller).
 
@@ -77,7 +77,7 @@ Each script prints what it's doing and saves results — read the terminal outpu
 | Script | What it does |
 |---|---|
 | `1_explore_data.py` | Loads both datasets, checks for missing values, prints summary stats, plots voltage/power distributions and saves them as PNGs in `outputs/` |
-| `2_prepare_features.py` | Cleans missing data, engineers features that mirror what your hardware sensors measure (voltage drop rate, current spikes, sudden zero-readings), merges both datasets into one training set |
+| `2_prepare_features.py` | Cleans missing data, engineers features that mirror what the hardware sensors measure (voltage drop rate, current spikes, sudden zero-readings), merges both datasets into one training set |
 | `3_train_model.py` | Trains two models: a Random Forest (easy to interpret, good baseline) and a small Neural Network (better for edge deployment). Prints accuracy, precision, recall, and a confusion matrix. **Precision/recall matter more than raw accuracy here** — missing real theft (false negative) is worse than a false alarm |
 | `4_convert_to_edge.py` | Converts the trained Neural Network into TensorFlow Lite format — a compressed model small enough to run on a microcontroller. Prints the size before/after conversion |
 
